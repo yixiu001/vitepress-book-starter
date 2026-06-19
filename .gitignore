@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+dist
+site/.vitepress/cache
+site/.vitepress/dist
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
